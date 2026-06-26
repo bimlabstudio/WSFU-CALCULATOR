@@ -2,7 +2,7 @@
 
 Lightweight C# utility for calculating **Water Supply Fixture Units (WSFU)** per **Florida Building Code (FBC) Plumbing, Table AP103.3(2)**.
 
-Part of the MEP Compliance toolkit developed by [BIM Lab Studio](https://www.bimlabstudio.com).
+Part of the MEP Compliance toolkit developed by **BIM Lab Studio**
 
 ---
 
@@ -58,7 +58,7 @@ Hot WSFU      : 8.4
 
 This library calculates WSFU only. Pipe sizing, pressure loss, and full plumbing compliance verification are handled by the complete MEP Compliance plugin for Autodesk Revit.
 
-For inquiries: karen.sanchez@bimlabstudio.com
+For inquiries: info@bimlabstudio.com
 
 ## License
 
